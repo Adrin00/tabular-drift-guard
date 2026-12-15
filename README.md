@@ -4,7 +4,7 @@
 
 **Automated Data Drift & Slice-Error Auditor for Analytics and ML Pipelines**
 
-`tabular-drift-guard` is a lightweight Python library, CLI tool, and Streamlit web app that audits incoming tabular datasets against historical baselines—detecting schema regressions, statistical feature drift (PSI, KS-Test, Total Variation Distance), and statistically significant subgroup (slice) prediction errors.
+`tabular-drift-guard` is a lightweight Python library, CLI tool, and Streamlit web app that audits incoming tabular datasets against historical baselines—detecting schema regressions, statistical feature drift (PSI, KS-Test, Total Variation Distance), and statistically significant subgroup (slice) prediction errors. It only takes CSV format.
 
 ## Installation
 
