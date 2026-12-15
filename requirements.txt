@@ -1,0 +1,9 @@
+-e .
+pandas
+numpy
+scipy
+statsmodels
+typer
+matplotlib
+jinja2
+streamlit

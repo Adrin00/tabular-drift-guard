@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabular-drift-guard"
+version = "0.1.0"
+description = "Automated Data Drift & Slice-Error Auditor for Analytics Pipelines"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "statsmodels",
+    "typer",
+    "matplotlib",
+    "jinja2",
+    "streamlit"
+]
+
+[project.scripts]
+drift-guard = "drift_guard.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
