@@ -1,5 +1,7 @@
 # Tabular Drift Guard
 [![CI Tests](https://github.com/Adrin00/tabular-drift-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Adrin00/tabular-drift-guard/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/github/1497596386.svg)](https://doi.org/10.5281/zenodo.25237668)
+
 **Automated Data Drift & Slice-Error Auditor for Analytics and ML Pipelines**
 
 `tabular-drift-guard` is a lightweight Python library, CLI tool, and Streamlit web app that audits incoming tabular datasets against historical baselines—detecting schema regressions, statistical feature drift (PSI, KS-Test, Total Variation Distance), and statistically significant subgroup (slice) prediction errors.
