@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Tabular Drift Guard: Automated Data Drift & Slice-Error Auditor for Analytics and ML Pipelines"
+version: "0.1.0"
+doi: 10.5281/zenodo.25237669
+date-released: 2026-12-15
+url: "https://github.com/Adrin00/tabular-drift-guard"
+authors:
+  - family-names: "Adrin"
+    given-names: "Readhwana Reaz"
